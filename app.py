@@ -1,38 +1,3 @@
-# from time import time
-
-# import requests
-# import streamlit as st
-# import pandas as pd
-# from numpy.random import default_rng as rng
-
-# st.title("Akshana's Finances 📈")
-# st.sidebar.header("Major Countries").selectbox("Select a country:", ["US", "Latin America", "Europe", "Asia","Futures" ])
-
-# api_URL = "https://pro-api.coingecko.com/api/v3/coins/bitcoin/history?date=2025-12-30' \
-#   --header 'x-cg-pro-api-key: <api-key> "
-# resp = requests.get(api_URL)
-# data = resp.json()
-
-
-# print(data.keys())
-# Information = data.get("Information",)
-# Time_Zone = data.get("Time Zone",)
-# Output_Size = data.get("Output Size",)
-# Interval = data.get("Interval",)
-# Symbol = data.get("Symbol",)
-# Last_Refreshed = data.get("Meta Data",).get("3. Last Refreshed",)
-
-# col1, col2, col3, col4, col5, col6 = st.columns(6)
-# col1.metric("Information", Information, "In😉")
-# col2.metric("Time Zone", Time_Zone,"Time Zone😉")
-# col3.metric("Output Size", Output_Size,"Output Size😉")
-# col4.metric("Interval", Interval,"Interval😉")
-# col5.metric(f"Symbol: {Symbol}","Symbol😉")
-# col6.metric(f"Last Refreshed: {Last_Refreshed} data[Majour_Countries][Last_Refreshed]","Last Refreshed😉")
-
-# from urllib import response
-# from xml.etree.ElementTree import PI
-
 import streamlit as st
 import requests
 import pandas as pd
